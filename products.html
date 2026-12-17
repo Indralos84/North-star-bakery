@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="bakery-logo.png" alt="North Star Bakery logo">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Breads, Pastries, and Cakes</h1>
+    <p>Filter by category or save favorites below. Your saved list is remembered automatically and pre-fills the pre-order form on our Contact page.</p>
+
+    <img src="bakery-bread.jpg" alt="Fresh hearth loaves and rolls arranged on wooden shelves">
+
+    <section class="favorites-panel" aria-live="polite">
+      <div class="favorites-header">
+        <h2>Saved Favorites (<span id="fav-count">0</span>)</h2>
+        <div class="favorites-actions">
+          <a href="contact.html" class="cta-link">Pre-Order Saved Items</a>
+          <button type="button" id="clear-favs-btn" class="secondary-btn">Clear All</button>
+        </div>
+      </div>
+      <ul id="fav-list"></ul>
+    </section>
+
+    <div class="filter-bar" id="filter-controls" role="group" aria-label="Filter products by category"></div>
+
+    <div class="product-grid" id="product-list"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery &bull; 418 Cedar Avenue</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
